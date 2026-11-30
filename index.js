@@ -123,6 +123,7 @@ require("./modules/preset")(bot);
 require("./modules/ngl-s")(bot);
 require("./modules/pdf")(bot);
 // require("./modules/twitter")(bot);
+require("./modules/wa")(bot);
 
 const CONFIG = {
   name: process.env.BOT_NAME || "BOT System",
@@ -197,10 +198,11 @@ const mainKeyboard = Markup.inlineKeyboard([
     Markup.button.callback("💻 Source", "source"),
   ],
   [
-    Markup.button.url("🌐 GitHub", CONFIG.github),
+    Markup.button.callback("🤝 Pairing WA", "pairing_menu"),
     Markup.button.callback("🗑 Trash Menu", "trashmenu"),
   ],
   [
+    Markup.button.url("🌐 GitHub", CONFIG.github),
     Markup.button.callback("🔄 Refresh", "home"),
   ],
 ]);
